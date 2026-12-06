@@ -21,6 +21,8 @@
 ## 📊 分析结果展示
 
 以下是各店铺经过数据清洗后的销售表现汇总：
-![清洗后数据]("C:\Users\Bdog2333\Desktop\清洗后数据.png")
-![店内汇总表]("C:\Users\Bdog2333\Desktop\店内汇总表.png")
+
+<img width="522" height="192" alt="店内汇总表" src="https://github.com/user-attachments/assets/fefab0b6-f818-4ede-91fb-7ff74803a782" />
+<img width="886" height="767" alt="清洗后数据" src="https://github.com/user-attachments/assets/4d43d264-de49-4ac3-a6cc-24a148c9e970" />
+
 **结论**桂林店（S01）的客单价最高，桂林店（S01）的订单总量也是最大的，建议优化广州和深圳店的连带销售策略以提升客单价。
