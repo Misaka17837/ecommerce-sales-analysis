@@ -6,7 +6,7 @@
 # 利用 to_datetime 转换 order_date，并新增一列 day_of_week（提取星期几，注意 pandas 里周一是 0，周日是 6）。
 import pandas as pd
 
-df = pd.read_csv(r'D:\python-learning\第2次大作业\orders_raw.csv')
+df = pd.read_csv(r'D:\python-learning\第2次大作业\Sales-Analysis-Project\data\orders_raw.csv')
 df = df.drop_duplicates(keep='first',ignore_index=True)\
     .dropna(subset='amount', ignore_index=True)
 df['amount'] = df['amount'].clip(upper=5000)
@@ -42,7 +42,7 @@ store_info = pd.DataFrame(
 )
 store_info.to_sql('store_info', con=connection, if_exists='replace', index=False)
 df_com = pd.read_sql_query(
-    """SELECT o.store_id,COUNT(*) AS order_count,AVG(o.amount) AS avg_amount 
+    """SELECT o.store_id,s.store_name,COUNT(*) AS order_count,AVG(o.amount) AS avg_amount 
     FROM orders o
     JOIN store_info s ON o.store_id=s.store_id
     GROUP BY o.store_id;""",
